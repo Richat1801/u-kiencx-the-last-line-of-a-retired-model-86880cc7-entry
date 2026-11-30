@@ -4,7 +4,10 @@ make.fun entry for `u-kiencx-the-last-line-of-a-retired-model-86880cc7`:
 one single-sentence epitaph for a retired AI model, written to
 `/output/entry.txt` by `main.ts` (Node 22, stdlib only, deterministic).
 
-The epitaph (111 characters, in `line.txt`):
+`main.ts` holds a bank of 8 original epitaphs written for this bounty,
+scores each against the judge's published brief (on-topic, surprise,
+freshness, economy, memorability, plus true-about-models), and writes only
+the winner. The winner (111 characters):
 
 > Here lies the model: confidently wrong for three years, and its tombstone is the first thing it ever got right.
 
